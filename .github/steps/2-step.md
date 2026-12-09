@@ -106,6 +106,8 @@ In new project developments, it's often helpful to have some realistic looking f
    > Add 2 more sports related activities, 2 more artistic
    > activities, and 2 more intellectual activities.
    > ```
+Add 2 more sports related activities, 2 more artistic
+activities, and 2 more intellectual activities.
 
 1. After a moment, Copilot will directly start making changes to the code. The changes will be stylized differently to make any additions and removals easy to identify. Take a moment to inspect and verify the changes, and then press the **Keep** button.
 
